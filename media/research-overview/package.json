@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@types/react": "19.3.3",
-    "@types/web": "0.0.361",
+    "@types/web": "0.0.368",
     "prettier": "3.10.2",
     "typescript": "7.0.2"
   },
